@@ -1,0 +1,11 @@
+# Evitar ejecución de scripts en /uploads
+php_flag engine off
+
+# Solo permitir imágenes
+<FilesMatch "\.(php|php5|php7|phtml|html|js|exe|sh|bat)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Evitar listado de archivos
+Options -Indexes

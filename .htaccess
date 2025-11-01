@@ -1,0 +1,12 @@
+# Evitar mostrar errores de PHP
+php_flag display_errors Off
+php_flag log_errors On
+
+# Proteger archivos sensibles
+<FilesMatch "^(conexion|config|opciones_categorias|.*\.sql)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Evitar listado de directorios
+Options -Indexes
